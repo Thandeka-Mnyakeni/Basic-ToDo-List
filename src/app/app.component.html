@@ -1,0 +1,9 @@
+<main class = "main">
+  <h1>To-Do List</h1>
+
+  <app-add-item (newTodo)="addToDo($event)"></app-add-item>
+
+  <app-todo-list [todoList]="todos"
+  (todoDeleted)="handleDeletedTodo($event)"></app-todo-list>
+
+</main>
